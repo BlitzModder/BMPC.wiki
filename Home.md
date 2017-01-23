@@ -11,8 +11,8 @@ Androidに適応する際は、USBでつないで
 左上の設定ボタンから「Blitzへのパス」を「Other」にして、「Data」フォルダへのパスに設定してください  
 
 [リリースページ](https://github.com/BlitzModder/BMPC/releases)  
-Windows版(32bit) BlitzModder-～.～.～-ia32-win.zip  
-Windows版(64bit) BlitzModder-～.～.～-mac.zip  
-Mac版            BlitzModder-～.～.～-win.zip  
+Windows版(32bit): BlitzModder-～.～.～-ia32-win.zip  
+Windows版(64bit): BlitzModder-～.～.～-mac.zip  
+Mac版:            BlitzModder-～.～.～-win.zip  
 
 [English](HOME-En)
