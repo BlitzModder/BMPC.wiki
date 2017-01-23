@@ -10,8 +10,8 @@ When appling to Android, insert the USB cable and
 switch "Path to blitz" to "Other" and enter the path to "Data" Folder from the left top setting button.
 
 [Release Page](https://github.com/BlitzModder/BMPC/releases)  
-Windows Edtion(32bit) BlitzModder-～.～.～-ia32-win.zip  
-Windows Edtion(64bit) BlitzModder-～.～.～-mac.zip  
-Mac Edition           BlitzModder-～.～.～-win.zip  
+Windows Edtion(32bit): BlitzModder-～.～.～-ia32-win.zip  
+Windows Edtion(64bit): BlitzModder-～.～.～-mac.zip  
+Mac Edition:           BlitzModder-～.～.～-win.zip  
 
 [日本語](HOME)
