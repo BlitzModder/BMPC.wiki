@@ -1,7 +1,6 @@
 # BlitzModder for PC
 BlitzModder which supports Windows(Steam), Mac(Steam), Mac(AppStore), Android(using USB cable).  
 It wont support Windows(Win10Store).  
-This is a beta version now.  
 
 When appling to Mac(AppStore), execute BlitzModder on Administration Mode and  
 switch "Path to blitz" to "Mac(AppStore)" from the left top setting button.  
