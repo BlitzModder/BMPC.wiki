@@ -2,7 +2,6 @@
 BlitzModderのPC版です  
 Windows(Steam), Mac(Steam), Mac(AppStore), Android(USB経由)に対応しています  
 Windows(Win10Store)に関しては対応する予定はありません  
-ベータ版なのでまだ動作が不安定です
 
 Mac(AppStore)に適応する際は、BlitzModderを管理者権限で起動したうえで  
 左上の設定ボタンから「Blitzへのパス」をMac(AppStore)に切り替えてください  
